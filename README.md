@@ -16,7 +16,7 @@ Lab experiments for Full Stack Development Workshop-I (25VA351), B.Tech III Seme
 | 8 | MongoDB CRUD | Inserted, queried, updated and deleted student records using mongosh. |
 | 9 | Student REST API | Built CRUD endpoints with Express and Mongoose, tested in Postman. |
 | 10 | Git and GitHub | Pushed a project to GitHub with a README and `.gitignore`. |
-| 11 | <!-- add title --> | <!-- add short description --> |
+| 11 | Create Docker file for Node.js
 | 12 | Student Management System | Full-stack app to add, view and delete students, deployed on Render. |
 
 ## Experiment 11: <!-- add title -->
